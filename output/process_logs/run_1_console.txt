@@ -1,0 +1,32 @@
+==============================================================================
+PQUEExcavOnPremEncoder :: PQUE Excavation & Ground Online Encoder             
+==============================================================================
+Get Browser ID                                                        [1]
+| PASS |
+------------------------------------------------------------------------------
+Login To PQUE                                                         | PASS |
+------------------------------------------------------------------------------
+Enter Email and Password                                              | PASS |
+------------------------------------------------------------------------------
+After Login                                                           | PASS |
+------------------------------------------------------------------------------
+Owner Information                                                     | PASS |
+------------------------------------------------------------------------------
+Location Details                                                      [START] Location Details
+[CHECKPOINT] Clicking scope type checkboxes
+[CHECKPOINT] Clicking excavation nature checkboxes
+[CHECKPOINT] Opening map
+[CHECKPOINT] Submitting Location Details
+[DONE] Location Details
+| PASS |
+------------------------------------------------------------------------------
+Professionals Tab                                                     | PASS |
+------------------------------------------------------------------------------
+Documents Tab                                                         | PASS |
+------------------------------------------------------------------------------
+PQUEExcavOnPremEncoder :: PQUE Excavation & Ground Online Encoder     | PASS |
+8 tests, 8 passed, 0 failed
+==============================================================================
+Output:  C:\Users\USER\Python\PQUEAutomationApp\dist\PQUEAutomationLauncher\output\Excavation_&_Ground_Permit_On_Prem_20260603_103323_run_1\output.xml
+Log:     C:\Users\USER\Python\PQUEAutomationApp\dist\PQUEAutomationLauncher\output\Excavation_&_Ground_Permit_On_Prem_20260603_103323_run_1\log.html
+Report:  C:\Users\USER\Python\PQUEAutomationApp\dist\PQUEAutomationLauncher\output\Excavation_&_Ground_Permit_On_Prem_20260603_103323_run_1\report.html
